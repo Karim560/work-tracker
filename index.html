@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self' https://script.google.com https://script.googleusercontent.com; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#14130f">
+<title>Work Tracker</title>
+<link rel="icon" href="assets/icon.png">
+<link rel="stylesheet" href="assets/tracker.css">
+<script src="assets/config.js" defer></script>
+<script src="assets/tracker.js" defer></script>
+<script src="assets/app.js" defer></script>
+</head>
+<body>
+<main class="center" id="lock">
+<img class="logo" src="assets/logo-big.webp" alt="XMP" width="600" height="233">
+<h1 class="latin" dir="ltr">Work Tracker</h1>
+<div class="rail"></div>
+<form id="form">
+<label for="person">الاسم</label>
+<input id="person" type="text" autocomplete="name" maxlength="40" aria-describedby="person-limit">
+<p class="help" id="person-limit" role="status"></p>
+<label for="code">رمز الدخول</label>
+<input id="code" type="text" dir="ltr" autocomplete="off" autocapitalize="characters" autocorrect="off" spellcheck="false" placeholder="XXXX-XXXX-XXXX" aria-describedby="message">
+<button class="submit" id="submit" type="submit">عرض المتابعة</button>
+</form>
+<p id="message" aria-live="assertive"></p>
+<button class="button" id="retry" type="button" hidden>إعادة المحاولة</button>
+<noscript><p>تحتاج هذه الصفحة إلى تفعيل JavaScript.</p></noscript>
+</main>
+<div id="app" hidden></div>
+<dialog id="dialog" aria-labelledby="dialog-title"></dialog>
+<p id="toast" role="status"></p>
+</body>
+</html>
